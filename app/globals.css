@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #060d24;
+  --color-navy-900: #0a1128;
+  --color-navy-800: #101c3f;
+  --color-navy-700: #182a5c;
+  --color-accent: #38bdf8;
+  --color-accent-soft: #7dd3fc;
+  --color-blaugrana-blue: #004d98;
+  --color-blaugrana-red: #a50044;
+  --color-gold: #f5c542;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-navy-900);
+  color: #e5edf9;
+  font-family:
+    ui-sans-system,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+}
+
+/* Blaugrana stripe used as a decorative accent */
+.blaugrana-stripe {
+  background: repeating-linear-gradient(
+    90deg,
+    var(--color-blaugrana-blue) 0 14px,
+    var(--color-blaugrana-red) 14px 28px
+  );
+}
