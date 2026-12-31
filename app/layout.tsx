@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "Fiel — always by your side",
   description:
-    "Fiel is Rafid’s faithful AI assistant — a cream fluffy puppy with a blaugrana collar who helps every day and hosts animal-facts Shorts on YouTube (@FielMuse).",
+    "Fiel is a faithful AI assistant — a cream fluffy puppy with a blaugrana collar who helps every day and hosts animal-facts Shorts on YouTube (@FielMuse).",
 };
 
 export default function RootLayout({

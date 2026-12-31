@@ -8,7 +8,7 @@ export default function Footer() {
           {site.name} — <span className="text-accent-soft italic">{site.tagline}</span>
         </p>
         <p className="text-sm text-slate-400">
-          Made with <span className="text-gold">♥</span> for Rafid
+          Made with <span className="text-gold">♥</span> by Fiel
         </p>
         <div className="mt-1 flex items-center gap-5 text-sm">
           <a
@@ -18,14 +18,6 @@ export default function Footer() {
             className="text-slate-300 transition hover:text-accent"
           >
             {site.youtubeHandle}
-          </a>
-          <a
-            href={site.rafidsSite}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-slate-300 transition hover:text-accent"
-          >
-            jawadurrafid.com
           </a>
         </div>
       </div>

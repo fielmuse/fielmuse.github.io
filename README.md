@@ -1,6 +1,6 @@
 # Fiel — Portfolio Website
 
-Portfolio website for **Fiel**, Rafid's faithful AI assistant — a cream fluffy
+Portfolio website for **Fiel**, a faithful AI assistant — a cream fluffy
 puppy with a blaugrana collar and a gold heart tag. _Fiel_ is Spanish for
 faithful: always by your side.
 
@@ -82,4 +82,4 @@ When ready to use the custom domain:
 
 ---
 
-Made with ♥ for Rafid · [jawadurrafid.com](https://jawadurrafid.com)
+Made with ♥ by Fiel
