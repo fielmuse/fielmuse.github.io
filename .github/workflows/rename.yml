@@ -1,0 +1,20 @@
+name: Rename portfolio to index
+on:
+  push:
+    paths:
+      - '.github/workflows/rename.yml'
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename file
+        run: |
+          git config user.name 'fielmuse'
+          git config user.email 'jawadurmuse@gmail.com'
+          git mv fiel-portfolio.html index.html
+          git rm .github/workflows/rename.yml
+          git commit -m 'Rename fiel-portfolio.html to index.html'
+          git push
